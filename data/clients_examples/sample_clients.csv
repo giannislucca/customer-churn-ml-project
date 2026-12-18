@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges
+0001-FGHTY,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,85.50,85.50
+0002-ASDFG,Male,0,No,No,5,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.30,410.20
+0003-QWERT,Female,1,No,No,15,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,65.25,978.75
+0004-ZXCVB,Male,0,Yes,Yes,24,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),70.10,1682.40
+0005-POIUY,Female,0,Yes,No,36,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,No,Credit card (automatic),60.00,2160.00
+0006-LKJHG,Male,1,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,99.90,199.80
+0007-MNBVC,Female,0,No,No,8,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,78.40,627.20
+0008-RTYUI,Male,0,Yes,Yes,52,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),82.15,4271.80
+0009-GHJKL,Female,0,Yes,No,60,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),95.00,5700.00
+0010-VBNMM,Male,1,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,55.60,166.80
